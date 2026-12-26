@@ -1,0 +1,119 @@
+group,agents,reference,target,by,label,n,reference_pct,target_pct,gain_pp,wins,ties,losses
+Guard confirmation,8,no_history,guard,model,DRL-Nav,8,18.75,100.0,81.25,8,0,0
+Guard confirmation,8,no_history,guard,model,GCBF+,8,18.75,75.0,56.25,6,1,1
+Guard confirmation,8,no_history,guard,model,GenNav,8,15.625,100.0,84.375,8,0,0
+Guard confirmation,8,no_history,guard,model,Layered actor,8,17.1875,79.6875,62.5,7,0,1
+Guard confirmation,8,no_history,guard,model,NavRL Python,8,20.3125,73.4375,53.125,8,0,0
+Guard confirmation,8,no_history,guard,model,NavRL 3D,8,17.1875,96.875,79.6875,8,0,0
+Guard confirmation,8,no_history,guard,layout,comb_deadend,12,0.0,76.0417,76.0417,12,0,0
+Guard confirmation,8,no_history,guard,layout,fork_closed_pair,12,69.7917,89.5833,19.7917,9,1,2
+Guard confirmation,8,no_history,guard,layout,zigzag_deadend,12,0.0,86.4583,86.4583,12,0,0
+Guard confirmation,8,no_history,guard,layout,zigzag_open,12,2.0833,97.9167,95.8333,12,0,0
+Guard confirmation,8,no_range_check,guard,model,DRL-Nav,8,90.625,100.0,9.375,3,5,0
+Guard confirmation,8,no_range_check,guard,model,GCBF+,8,37.5,75.0,37.5,6,1,1
+Guard confirmation,8,no_range_check,guard,model,GenNav,8,90.625,100.0,9.375,2,6,0
+Guard confirmation,8,no_range_check,guard,model,Layered actor,8,81.25,79.6875,-1.5625,1,4,3
+Guard confirmation,8,no_range_check,guard,model,NavRL Python,8,78.125,73.4375,-4.6875,2,1,5
+Guard confirmation,8,no_range_check,guard,model,NavRL 3D,8,95.3125,96.875,1.5625,2,5,1
+Guard confirmation,8,no_range_check,guard,layout,comb_deadend,12,68.75,76.0417,7.2917,6,3,3
+Guard confirmation,8,no_range_check,guard,layout,fork_closed_pair,12,85.4167,89.5833,4.1667,1,10,1
+Guard confirmation,8,no_range_check,guard,layout,zigzag_deadend,12,75.0,86.4583,11.4583,5,3,4
+Guard confirmation,8,no_range_check,guard,layout,zigzag_open,12,86.4583,97.9167,11.4583,4,6,2
+Guard confirmation,8,no_braking,guard,model,DRL-Nav,8,100.0,100.0,0.0,0,8,0
+Guard confirmation,8,no_braking,guard,model,GCBF+,8,57.8125,75.0,17.1875,5,3,0
+Guard confirmation,8,no_braking,guard,model,GenNav,8,96.875,100.0,3.125,1,7,0
+Guard confirmation,8,no_braking,guard,model,Layered actor,8,78.125,79.6875,1.5625,1,7,0
+Guard confirmation,8,no_braking,guard,model,NavRL Python,8,32.8125,73.4375,40.625,7,1,0
+Guard confirmation,8,no_braking,guard,model,NavRL 3D,8,96.875,96.875,0.0,0,8,0
+Guard confirmation,8,no_braking,guard,layout,comb_deadend,12,62.5,76.0417,13.5417,5,7,0
+Guard confirmation,8,no_braking,guard,layout,fork_closed_pair,12,76.0417,89.5833,13.5417,3,9,0
+Guard confirmation,8,no_braking,guard,layout,zigzag_deadend,12,81.25,86.4583,5.2083,3,9,0
+Guard confirmation,8,no_braking,guard,layout,zigzag_open,12,88.5417,97.9167,9.375,3,9,0
+Guard confirmation,8,base,guard,model,DRL-Nav,8,76.5625,100.0,23.4375,8,0,0
+Guard confirmation,8,base,guard,model,GCBF+,8,0.0,75.0,75.0,8,0,0
+Guard confirmation,8,base,guard,model,GenNav,8,62.5,100.0,37.5,7,1,0
+Guard confirmation,8,base,guard,model,Layered actor,8,0.0,79.6875,79.6875,8,0,0
+Guard confirmation,8,base,guard,model,NavRL Python,8,3.125,73.4375,70.3125,8,0,0
+Guard confirmation,8,base,guard,model,NavRL 3D,8,3.125,96.875,93.75,8,0,0
+Guard confirmation,8,base,guard,layout,comb_deadend,12,14.5833,76.0417,61.4583,12,0,0
+Guard confirmation,8,base,guard,layout,fork_closed_pair,12,29.1667,89.5833,60.4167,11,1,0
+Guard confirmation,8,base,guard,layout,zigzag_deadend,12,25.0,86.4583,61.4583,12,0,0
+Guard confirmation,8,base,guard,layout,zigzag_open,12,28.125,97.9167,69.7917,12,0,0
+Guard confirmation,8,filter,guard,model,DRL-Nav,8,73.4375,100.0,26.5625,8,0,0
+Guard confirmation,8,filter,guard,model,GCBF+,8,9.375,75.0,65.625,8,0,0
+Guard confirmation,8,filter,guard,model,GenNav,8,68.75,100.0,31.25,7,1,0
+Guard confirmation,8,filter,guard,model,Layered actor,8,53.125,79.6875,26.5625,6,1,1
+Guard confirmation,8,filter,guard,model,NavRL Python,8,29.6875,73.4375,43.75,8,0,0
+Guard confirmation,8,filter,guard,model,NavRL 3D,8,65.625,96.875,31.25,7,1,0
+Guard confirmation,8,filter,guard,layout,comb_deadend,12,48.9583,76.0417,27.0833,10,2,0
+Guard confirmation,8,filter,guard,layout,fork_closed_pair,12,63.5417,89.5833,26.0417,10,1,1
+Guard confirmation,8,filter,guard,layout,zigzag_deadend,12,38.5417,86.4583,47.9167,12,0,0
+Guard confirmation,8,filter,guard,layout,zigzag_open,12,48.9583,97.9167,48.9583,12,0,0
+Guard panel,8,base,guard,model,DRL-Nav,24,75.0,96.3542,21.3542,21,2,1
+Guard panel,8,base,guard,model,GCBF+,24,0.0,80.7292,80.7292,24,0,0
+Guard panel,8,base,guard,model,GenNav,24,48.4375,95.8333,47.3958,20,4,0
+Guard panel,8,base,guard,model,Layered actor,24,0.5208,92.1875,91.6667,24,0,0
+Guard panel,8,base,guard,model,NavRL Python,24,3.6458,91.6667,88.0208,24,0,0
+Guard panel,8,base,guard,model,NavRL 3D,24,5.7292,92.7083,86.9792,24,0,0
+Guard panel,8,base,guard,layout,comb_deadend,18,11.1111,76.3889,65.2778,17,1,0
+Guard panel,8,base,guard,layout,diagonal_chute,18,31.25,97.9167,66.6667,17,1,0
+Guard panel,8,base,guard,layout,fork_closed_pair,18,29.8611,93.75,63.8889,18,0,0
+Guard panel,8,base,guard,layout,fork_open_pair,18,33.3333,95.8333,62.5,16,2,0
+Guard panel,8,base,guard,layout,nested_baffles,18,15.2778,95.1389,79.8611,18,0,0
+Guard panel,8,base,guard,layout,offset_doors,18,13.8889,99.3056,85.4167,18,0,0
+Guard panel,8,base,guard,layout,zigzag_deadend,18,21.5278,81.25,59.7222,16,1,1
+Guard panel,8,base,guard,layout,zigzag_open,18,21.5278,93.0556,71.5278,17,1,0
+Guard panel,8,filter,guard,model,DRL-Nav,24,82.8125,96.3542,13.5417,12,11,1
+Guard panel,8,filter,guard,model,GCBF+,24,21.3542,80.7292,59.375,24,0,0
+Guard panel,8,filter,guard,model,GenNav,24,74.4792,95.8333,21.3542,15,8,1
+Guard panel,8,filter,guard,model,Layered actor,24,59.8958,92.1875,32.2917,17,6,1
+Guard panel,8,filter,guard,model,NavRL Python,24,47.9167,91.6667,43.75,23,1,0
+Guard panel,8,filter,guard,model,NavRL 3D,24,79.1667,92.7083,13.5417,12,10,2
+Guard panel,8,filter,guard,layout,comb_deadend,18,52.0833,76.3889,24.3056,12,3,3
+Guard panel,8,filter,guard,layout,diagonal_chute,18,80.5556,97.9167,17.3611,7,11,0
+Guard panel,8,filter,guard,layout,fork_closed_pair,18,65.9722,93.75,27.7778,11,7,0
+Guard panel,8,filter,guard,layout,fork_open_pair,18,75.0,95.8333,20.8333,12,5,1
+Guard panel,8,filter,guard,layout,nested_baffles,18,59.0278,95.1389,36.1111,16,2,0
+Guard panel,8,filter,guard,layout,offset_doors,18,68.0556,99.3056,31.25,13,5,0
+Guard panel,8,filter,guard,layout,zigzag_deadend,18,36.8056,81.25,44.4444,16,2,0
+Guard panel,8,filter,guard,layout,zigzag_open,18,50.0,93.0556,43.0556,16,1,1
+Guard panel,16,base,guard,model,DRL-Nav,8,57.0312,93.75,36.7188,8,0,0
+Guard panel,16,base,guard,model,GCBF+,8,0.0,57.0312,57.0312,8,0,0
+Guard panel,16,base,guard,model,GenNav,8,48.4375,96.0938,47.6562,8,0,0
+Guard panel,16,base,guard,model,Layered actor,8,0.0,90.625,90.625,8,0,0
+Guard panel,16,base,guard,model,NavRL Python,8,0.7812,67.1875,66.4062,8,0,0
+Guard panel,16,base,guard,model,NavRL 3D,8,1.5625,93.75,92.1875,8,0,0
+Guard panel,16,base,guard,layout,fork_closed_pair,12,19.2708,85.9375,66.6667,12,0,0
+Guard panel,16,base,guard,layout,nested_baffles,12,8.8542,93.2292,84.375,12,0,0
+Guard panel,16,base,guard,layout,zigzag_deadend,12,20.8333,69.7917,48.9583,12,0,0
+Guard panel,16,base,guard,layout,zigzag_open,12,22.9167,83.3333,60.4167,12,0,0
+Guard panel,16,filter,guard,model,DRL-Nav,8,71.875,93.75,21.875,8,0,0
+Guard panel,16,filter,guard,model,GCBF+,8,8.5938,57.0312,48.4375,8,0,0
+Guard panel,16,filter,guard,model,GenNav,8,68.75,96.0938,27.3438,8,0,0
+Guard panel,16,filter,guard,model,Layered actor,8,52.3438,90.625,38.2812,8,0,0
+Guard panel,16,filter,guard,model,NavRL Python,8,42.9688,67.1875,24.2188,6,1,1
+Guard panel,16,filter,guard,model,NavRL 3D,8,57.8125,93.75,35.9375,8,0,0
+Guard panel,16,filter,guard,layout,fork_closed_pair,12,59.375,85.9375,26.5625,12,0,0
+Guard panel,16,filter,guard,layout,nested_baffles,12,59.8958,93.2292,33.3333,12,0,0
+Guard panel,16,filter,guard,layout,zigzag_deadend,12,33.3333,69.7917,36.4583,10,1,1
+Guard panel,16,filter,guard,layout,zigzag_open,12,48.9583,83.3333,34.375,12,0,0
+Guard panel,32,base,guard,model,DRL-Nav,8,31.25,80.8594,49.6094,8,0,0
+Guard panel,32,base,guard,model,GCBF+,8,0.0,53.9062,53.9062,8,0,0
+Guard panel,32,base,guard,model,GenNav,8,39.4531,81.25,41.7969,8,0,0
+Guard panel,32,base,guard,model,Layered actor,8,0.3906,84.7656,84.375,8,0,0
+Guard panel,32,base,guard,model,NavRL Python,8,0.0,49.6094,49.6094,8,0,0
+Guard panel,32,base,guard,model,NavRL 3D,8,0.7812,88.6719,87.8906,8,0,0
+Guard panel,32,base,guard,layout,fork_closed_pair,12,9.1146,75.5208,66.4062,12,0,0
+Guard panel,32,base,guard,layout,nested_baffles,12,8.5938,85.6771,77.0833,12,0,0
+Guard panel,32,base,guard,layout,zigzag_deadend,12,14.0625,53.9062,39.8438,12,0,0
+Guard panel,32,base,guard,layout,zigzag_open,12,16.1458,77.6042,61.4583,12,0,0
+Guard panel,32,filter,guard,model,DRL-Nav,8,57.0312,80.8594,23.8281,7,0,1
+Guard panel,32,filter,guard,model,GCBF+,8,7.0312,53.9062,46.875,8,0,0
+Guard panel,32,filter,guard,model,GenNav,8,52.7344,81.25,28.5156,7,0,1
+Guard panel,32,filter,guard,model,Layered actor,8,37.1094,84.7656,47.6562,8,0,0
+Guard panel,32,filter,guard,model,NavRL Python,8,19.5312,49.6094,30.0781,7,1,0
+Guard panel,32,filter,guard,model,NavRL 3D,8,67.9688,88.6719,20.7031,8,0,0
+Guard panel,32,filter,guard,layout,fork_closed_pair,12,48.6979,75.5208,26.8229,10,0,2
+Guard panel,32,filter,guard,layout,nested_baffles,12,43.4896,85.6771,42.1875,12,0,0
+Guard panel,32,filter,guard,layout,zigzag_deadend,12,24.7396,53.9062,29.1667,11,1,0
+Guard panel,32,filter,guard,layout,zigzag_open,12,44.0104,77.6042,33.5938,12,0,0

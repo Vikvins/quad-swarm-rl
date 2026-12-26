@@ -1,0 +1,43 @@
+setting,adapter,drones,safe,reached,contact,obstacle,room,neighbor,timeout
+guard,all,384,336,375,43,24,13,33,9
+guard,DRL-Nav,64,64,64,0,0,0,0,0
+guard,GCBF+,64,48,64,16,13,3,9,0
+guard,GenNav,64,64,64,0,0,0,0,0
+guard,Layered actor,64,51,57,10,2,5,10,7
+guard,NavRL Python,64,47,64,17,9,5,14,0
+guard,NavRL 3D,64,62,62,0,0,0,0,2
+no_range_check,all,384,303,373,75,49,22,42,11
+no_range_check,DRL-Nav,64,58,64,6,2,5,6,0
+no_range_check,GCBF+,64,24,64,40,35,10,14,0
+no_range_check,GenNav,64,58,64,6,2,0,4,0
+no_range_check,Layered actor,64,52,54,7,2,2,6,10
+no_range_check,NavRL Python,64,50,64,14,6,5,10,0
+no_range_check,NavRL 3D,64,61,63,2,2,0,2,1
+no_braking,all,384,296,344,79,25,50,62,40
+no_braking,DRL-Nav,64,64,64,0,0,0,0,0
+no_braking,GCBF+,64,37,61,27,13,14,18,3
+no_braking,GenNav,64,62,64,2,0,1,2,0
+no_braking,Layered actor,64,50,56,10,2,5,10,8
+no_braking,NavRL Python,64,21,37,40,10,30,32,27
+no_braking,NavRL 3D,64,62,62,0,0,0,0,2
+no_history,all,384,69,80,229,156,155,211,304
+no_history,DRL-Nav,64,12,12,34,20,24,33,52
+no_history,GCBF+,64,12,15,50,44,38,44,49
+no_history,GenNav,64,10,12,31,20,14,31,52
+no_history,Layered actor,64,11,12,35,22,22,32,52
+no_history,NavRL Python,64,13,18,43,26,34,35,46
+no_history,NavRL 3D,64,11,11,36,24,23,36,53
+filter,all,384,192,360,190,156,63,68,24
+filter,DRL-Nav,64,47,64,17,16,4,8,0
+filter,GCBF+,64,6,63,58,54,23,18,1
+filter,GenNav,64,44,64,20,20,0,2,0
+filter,Layered actor,64,34,64,30,27,3,7,0
+filter,NavRL Python,64,19,41,43,18,30,27,23
+filter,NavRL 3D,64,42,64,22,21,3,6,0
+base,all,384,93,164,225,207,113,100,220
+base,DRL-Nav,64,49,49,0,0,0,0,15
+base,GCBF+,64,0,25,64,62,56,28,39
+base,GenNav,64,40,40,0,0,0,0,24
+base,Layered actor,64,0,26,64,64,17,31,38
+base,NavRL Python,64,2,18,62,58,21,22,46
+base,NavRL 3D,64,2,6,35,23,19,19,58

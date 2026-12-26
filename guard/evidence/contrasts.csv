@@ -1,0 +1,12 @@
+group,agents,reference,target,n,reference_pct,target_pct,gain_pp,wins,ties,losses,lo_pp,hi_pp,drop_min,drop_max,adapters_up,adapters_tied,adapters_down
+Guard confirmation,8,no_history,guard,48,17.9688,87.5,69.5312,45,1,2,36.4583,91.1458,60.7639,86.1111,6,0,0
+Guard confirmation,8,no_range_check,guard,48,78.9062,87.5,8.5938,16,22,10,5.7292,11.4583,7.6389,10.0694,4,0,2
+Guard confirmation,8,no_braking,guard,48,77.0833,87.5,10.4167,14,34,0,7.2917,13.5417,9.375,12.1528,4,2,0
+Guard confirmation,8,base,guard,48,24.2188,87.5,63.2812,47,1,0,60.6771,67.7083,61.1111,64.2361,6,0,0
+Guard confirmation,8,filter,guard,48,50.0,87.5,37.5,44,3,1,26.5625,48.4375,33.6806,41.3194,6,0,0
+Guard panel,8,base,guard,144,22.2222,91.5799,69.3576,137,6,1,63.9757,75.5208,67.0635,70.7341,6,0,0
+Guard panel,8,filter,guard,144,60.9375,91.5799,30.6424,103,36,5,24.3056,37.1528,28.6706,32.5397,6,0,0
+Guard panel,16,base,guard,48,17.9688,83.0729,65.1042,48,0,0,53.3854,78.3854,58.6806,70.4861,6,0,0
+Guard panel,16,filter,guard,48,50.3906,83.0729,32.6823,46,1,1,28.5156,35.6771,31.4236,34.7222,6,0,0
+Guard panel,32,base,guard,48,11.9792,73.1771,61.1979,48,0,0,46.4844,73.1771,55.9028,68.316,6,0,0
+Guard panel,32,filter,guard,48,40.2344,73.1771,32.9427,45,1,2,27.9948,38.9323,29.8611,34.9826,6,0,0

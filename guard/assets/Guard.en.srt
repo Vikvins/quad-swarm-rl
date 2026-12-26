@@ -1,0 +1,264 @@
+1
+00:00:00,000 --> 00:00:06,000
+Eight drones. One blind turn. Can they all reach
+their goals without a collision?
+
+2
+00:00:06,000 --> 00:00:12,000
+This is Guard. It helps a pretrained policy
+navigate without changing its weights.
+
+3
+00:00:12,000 --> 00:00:17,200
+In QuadSwarm, we replay the same start with one
+frozen policy.
+
+4
+00:00:17,200 --> 00:00:22,400
+Base sends the adapted policy command straight
+to the controller. All eight hit a wall.
+
+5
+00:00:22,400 --> 00:00:27,600
+Our stronger baseline, Filter, adds local
+planning. Four arrive safely.
+
+6
+00:00:27,600 --> 00:00:32,800
+Now watch Guard. All eight clear the turn and
+reach their goals safely.
+
+7
+00:00:32,800 --> 00:00:38,000
+Each trail stops at first contact. We score the
+full minute.
+
+8
+00:00:38,000 --> 00:00:43,333
+Now close the passage. This policy can already
+follow a planned route.
+
+9
+00:00:43,333 --> 00:00:48,667
+On the left, three drones run out of time
+without a single collision.
+
+10
+00:00:48,667 --> 00:00:54,000
+With Guard, all eight arrive safely using the
+same policy weights.
+
+11
+00:00:54,000 --> 00:00:59,000
+How does Guard help? Follow one drone through
+the open corridor.
+
+12
+00:00:59,000 --> 00:01:04,000
+Its scans reveal a local route. Guard picks a
+visible waypoint.
+
+13
+00:01:04,000 --> 00:01:09,000
+The frozen policy proposes a velocity toward
+that waypoint.
+
+14
+00:01:09,000 --> 00:01:14,000
+Guard checks the motion before the flight
+controller drives the motors.
+
+15
+00:01:14,000 --> 00:01:19,500
+We can see the whole corridor. Drone four can
+only map what it senses.
+
+16
+00:01:19,500 --> 00:01:25,000
+On the right, each ray marks free space up to
+the first obstacle.
+
+17
+00:01:25,000 --> 00:01:30,500
+The grid remembers earlier scans. New
+measurements can correct it.
+
+18
+00:01:30,500 --> 00:01:36,000
+Guard favors wider gaps and picks a waypoint the
+drone can see.
+
+19
+00:01:36,000 --> 00:01:40,750
+Each policy needs its own inputs. The adapter
+translates for us.
+
+20
+00:01:40,750 --> 00:01:48,350
+NavRL uses a heading frame. GCBF+ uses a graph.
+GenNav reads a range image.
+
+21
+00:01:48,350 --> 00:01:54,000
+Each adapter returns a velocity in world
+coordinates. Guard checks it locally.
+
+22
+00:01:54,000 --> 00:01:59,500
+Pause at this corner. In the demo, you can vary
+the number of measurements.
+
+23
+00:01:59,500 --> 00:02:05,000
+Start with the grid alone. The predicted gap is
+just over twelve centimeters.
+
+24
+00:02:05,000 --> 00:02:10,500
+Restore the scan. One return falls almost
+exactly on the predicted path.
+
+25
+00:02:10,500 --> 00:02:16,000
+Guard checks all thirteen paths and finds one
+with over half a meter of clearance.
+
+26
+00:02:16,000 --> 00:02:22,000
+Let's zoom in. Both forecast samples clear the
+twelve-centimeter margin.
+
+27
+00:02:22,000 --> 00:02:28,000
+Between them, the predicted path comes within
+two point four millimeters of a return.
+
+28
+00:02:28,000 --> 00:02:34,000
+Guard checks the whole segment, then tests the
+alternative against nearby drones.
+
+29
+00:02:34,000 --> 00:02:39,333
+Now follow drone one in gold. Watch it approach
+that same corner.
+
+30
+00:02:39,333 --> 00:02:44,667
+At this instant, the green line shows the
+selected forecast.
+
+31
+00:02:44,667 --> 00:02:50,000
+The drone keeps checking as it turns. Follow its
+actual path to the goal.
+
+32
+00:02:50,000 --> 00:02:55,000
+At this closed fork, watch what happens near the
+goal.
+
+33
+00:02:55,000 --> 00:03:00,000
+Without braking, the drone repeatedly overshoots
+its target.
+
+34
+00:03:00,000 --> 00:03:05,000
+On a clear approach, Guard slows the drone as it
+gets closer.
+
+35
+00:03:05,000 --> 00:03:10,000
+It must hold for half a second and avoid contact
+for the full minute.
+
+36
+00:03:10,000 --> 00:03:15,667
+Can this work in a maze? Here, GenNav faces a
+series of blind alleys.
+
+37
+00:03:15,667 --> 00:03:21,333
+On the left, nobody crashes. But the drones keep
+exploring the same passages.
+
+38
+00:03:21,333 --> 00:03:27,000
+A full minute passes without an arrival. With
+Guard, all eight find the exit.
+
+39
+00:03:27,000 --> 00:03:32,500
+Now thirty-two drones face a series of offset
+barriers.
+
+40
+00:03:32,500 --> 00:03:38,000
+Without Guard, the first contacts happen between
+drones near the start.
+
+41
+00:03:38,000 --> 00:03:43,500
+On the right, each drone plans locally, without
+messages or a shared map.
+
+42
+00:03:43,500 --> 00:03:49,000
+In this run, safe arrivals go from zero to
+thirty-two.
+
+43
+00:03:49,000 --> 00:03:55,000
+Do those gains carry over? Each row compares
+Base and Guard over eight matched flights.
+
+44
+00:03:55,000 --> 00:04:01,000
+Six adapters, five policy families. Both NavRL
+adapters share weights.
+
+45
+00:04:01,000 --> 00:04:07,000
+We keep Guard fixed. Safe arrivals improve on
+average for every adapter.
+
+46
+00:04:07,000 --> 00:04:13,000
+We also compare against Filter, our own stronger
+baseline.
+
+47
+00:04:13,000 --> 00:04:19,000
+Guard leads both controls across all eighteen
+combinations of adapter and swarm size.
+
+48
+00:04:19,000 --> 00:04:25,000
+With thirty-two drones, safe arrivals rise from
+twelve to seventy-three percent.
+
+49
+00:04:25,000 --> 00:04:30,250
+We then tried two new starts on each of four
+familiar layouts.
+
+50
+00:04:30,250 --> 00:04:36,333
+Removing scan history had the biggest effect.
+Safe arrivals fell to eighteen percent.
+
+51
+00:04:36,333 --> 00:04:42,000
+Checking fresh returns and braking near the goal
+each helped on average.
+
+52
+00:04:42,000 --> 00:04:49,000
+To use Guard with another policy, connect its
+observations and velocity commands.
+
+53
+00:04:49,000 --> 00:04:56,000
+The policy keeps its training. Each drone gets a
+local guide and a second check before it moves.
